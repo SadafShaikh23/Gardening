@@ -1,0 +1,91 @@
+:root{
+  --bg:#f6fbf8;
+  --card:#ffffff;
+  --accent:#2f8f6d;
+  --muted:#6b6b6b;
+  --shadow: 0 6px 18px rgba(46,60,50,0.08);
+  --radius:10px;
+  --max-width:980px;
+  font-size:16px;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background:linear-gradient(180deg,var(--bg),#f0faf4);
+  color:#123;
+  -webkit-font-smoothing:antialiased;
+}
+
+.site-header{
+  text-align:center;
+  padding:28px 16px;
+  background:linear-gradient(90deg, rgba(47,143,109,0.1), transparent);
+  border-bottom:1px solid rgba(0,0,0,0.04);
+}
+.site-header h1{margin:0;font-size:1.6rem;color:var(--accent)}
+.tagline{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+
+.container{
+  max-width:var(--max-width);
+  margin:26px auto;
+  padding:0 16px 40px;
+}
+
+.intro{padding:12px 0 20px}
+.intro h2{margin:.2rem 0}
+.intro p{margin:6px 0 0;color:var(--muted)}
+
+.grid{
+  display:grid;
+  gap:16px;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  margin-top:12px;
+}
+
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+}
+.icon{
+  font-size:1.8rem;
+  line-height:1;
+  width:44px;
+  height:44px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:linear-gradient(180deg, rgba(47,143,109,0.12), rgba(47,143,109,0.06));
+  color:var(--accent);
+  flex-shrink:0;
+}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+
+.cta{
+  margin-top:20px;
+  padding:16px;
+  background:linear-gradient(90deg, rgba(47,143,109,0.04), transparent);
+  border-radius:8px;
+  border:1px solid rgba(47,143,109,0.06);
+}
+.cta h2{margin:.2rem 0}
+.cta p{margin:6px 0 0;color:var(--muted)}
+
+.site-footer{
+  text-align:center;
+  padding:18px 10px;
+  color:var(--muted);
+  font-size:.9rem;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0b1110;--card:#08120f;--accent:#66d3a3;--muted:#9fb7aa}
+  body{color:#e6efe7;background:linear-gradient(180deg,#07110f,#081613)}
+}
